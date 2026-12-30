@@ -1,5 +1,0 @@
-[ 2026-12-30 15:55:49,383 ] 42 root - INFO CSV converted successfully. Records: 11055
-[ 2026-12-30 15:55:49,383 ] 58 root - INFO Connecting to MongoDB Atlas...
-[ 2026-12-30 15:55:50,710 ] 73 root - INFO MongoDB Atlas connected successfully
-[ 2026-12-30 15:56:12,064 ] 83 root - INFO Successfully inserted 11055 records
-[ 2026-12-30 15:56:16,515 ] 96 root - INFO MongoDB connection closed

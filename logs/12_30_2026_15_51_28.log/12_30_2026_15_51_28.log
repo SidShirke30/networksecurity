@@ -1,4 +1,0 @@
-[ 2026-12-30 15:51:28,717 ] 42 root - INFO CSV converted successfully. Records: 11055
-[ 2026-12-30 15:51:28,717 ] 58 root - INFO Connecting to MongoDB Atlas...
-[ 2026-12-30 15:51:30,727 ] 90 root - ERROR MongoDB insertion failed: bad auth : authentication failed, full error: {'ok': 0, 'errmsg': 'bad auth : authentication failed', 'code': 8000, 'codeName': 'AtlasError'}
-[ 2026-12-30 15:51:30,727 ] 96 root - INFO MongoDB connection closed

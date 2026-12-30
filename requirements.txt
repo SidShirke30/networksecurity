@@ -5,5 +5,5 @@ matplotlib
 pymongo
 certifi
 pymongo
-
+scikit-learn
 ##-e .
